@@ -1,1 +1,0 @@
-Este proyecto es un juego de mesa diseñado para ser jugado por 2 a 4 jugadores. Los jugadores pueden elegir un color y un nombre, y el juego presenta un tablero interactivo. El objetivo principal es proporcionar una experiencia de juego simple y amigable a través de una interfaz de consola.
