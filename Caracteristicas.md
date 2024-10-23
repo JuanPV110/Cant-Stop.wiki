@@ -1,0 +1,4 @@
+- Soporta de 2 a 4 jugadores.
+- Selección de colores únicos para cada jugador.
+- Representación visual del tablero en la consola.
+- Clases bien estructuradas para facilitar la extensibilidad y el mantenimiento.
