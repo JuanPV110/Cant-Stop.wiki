@@ -1,4 +1,5 @@
-1. celda
+# celda
+
 Descripción: Representa una celda en el tablero.
 
 Atributos:
@@ -8,7 +9,8 @@ Métodos:
 - celda(char a, char b, char c, char d): Constructor que inicializa los caracteres de la celda.
 - void mostrar() const: Imprime los caracteres de la celda.
 
-2. Ficha
+# Ficha
+
 Descripción: Representa una ficha de juego.
 
 Atributos:
@@ -18,7 +20,8 @@ Métodos:
 - Ficha(const string& color): Constructor que inicializa la ficha con un color.
 - void mostrar() const: Imprime el color de la ficha.
 
-3. Jugador
+# Jugador
+
 Descripción: Representa a un jugador en el juego.
 
 Atributos:
@@ -29,7 +32,8 @@ Métodos:
 - Jugador(const string& nombre, const string& color): Constructor que inicializa el jugador con nombre y color.
 - void mostrar() const: Imprime el nombre y color del jugador.
 
-4. Juego
+# Juego
+
 Descripción: Clase que maneja la lógica del juego y la interacción con los jugadores.
 
 Atributos:
@@ -39,7 +43,8 @@ Métodos:
 - void iniciar(): Solicita el número de jugadores (2-4), sus nombres y colores únicos.
 - void mostrarJugadores() const: Imprime la lista de jugadores.
 
-5. tablero
+# tablero
+
 Descripción: Clase que representa el tablero del juego.
 
 Atributos:
