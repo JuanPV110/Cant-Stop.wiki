@@ -15,7 +15,7 @@ Representa una celda en el tablero.
 
 # Ficha
 
-Descripción
+## Descripción
 
  Representa una ficha de juego.
 
@@ -30,7 +30,7 @@ Descripción
 
 # Jugador
 
-Descripción
+## Descripción
 
 Representa a un jugador en el juego.
 
@@ -46,7 +46,7 @@ Representa a un jugador en el juego.
 
 # Juego
 
-Descripción
+## Descripción
 
 Clase que maneja la lógica del juego y la interacción con los jugadores.
 
@@ -61,7 +61,7 @@ Clase que maneja la lógica del juego y la interacción con los jugadores.
 
 # tablero
 
-Descripción
+## Descripción
 
 Clase que representa el tablero del juego.
 
